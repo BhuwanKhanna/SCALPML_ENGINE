@@ -1,0 +1,9 @@
+{
+  "name": "Project",
+  "description": "ML-driven intraday scalping engine for NIFTY and BANKNIFTY using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
